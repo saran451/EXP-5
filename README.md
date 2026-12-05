@@ -2,7 +2,7 @@
 
 | **Name:** |SARAN N K| **Reg. No.:** |26018367 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |29/11/2026 | **Batch / Section:** |26ODJ084 |
 
 ---
 
